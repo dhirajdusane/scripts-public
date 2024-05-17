@@ -1,0 +1,1 @@
+s1 = cd C:\temp\jscript\libs\ngx-kundali-north-chart\projects\ngx-kundali-north-chart & ng build & cd C:\temp\jscript\libs\ngx-kundali-north-chart\projects\kundali-component-demo & npm i C:\temp\jscript\libs\ngx-kundali-north-chart\dist\ngx-kundali-north-chart & ng build &  ng serve

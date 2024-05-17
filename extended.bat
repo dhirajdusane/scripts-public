@@ -1,2 +1,2 @@
 @echo off
-::doskey /macrofile=<Your macro file>
+doskey /macrofile=%~dp0\exSetup.macro
