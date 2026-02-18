@@ -1,6 +1,7 @@
 l=dir
 c=cls
 x=exit
+r=cd %repo%
 ex=explorer %cd%
 np="%PROGRAMFILES%\Notepad++\notepad++.exe" $*
 t=cd /D "%SystemDrive%\Temp\"
@@ -29,4 +30,19 @@ nsetup=npm install -g @angular/cli
 dm=doskey /MACROS:ALL
 
 tf=terraform $*
+tfaa=terraform apply -auto-approve
+tfda=terraform destroy -auto-approve
+tfp=terraform plan
+
 aztf=aztfy $*
+tp=temporal $*
+
+k=C:\binary\kubectl.exe $*
+mk=minikube $*
+d=docker $*
+dc=docker-compose $*
+
+
+:: Start Keycloak on a different server port:
+docker run --name keycloak_dev -p 8180:8180 -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:latest start-dev --http-port=8180
+
