@@ -1,12 +1,18 @@
+;=File Directory operations
 l=dir
 c=cls
 x=exit
-r=cd %repo%
 ex=explorer %cd%
 np="%PROGRAMFILES%\Notepad++\notepad++.exe" $*
+
+
+;=local presets
+r=cd %repo%
 t=cd /D "%SystemDrive%\Temp\"
 re=refreshenv
 
+
+;=Git
 g=git $*
 gs=git status
 gc=git clone $*
@@ -14,21 +20,13 @@ gk=git checkout $*
 gu=git push
 gp=git pull --rebase
 gf=git fetch origin
-gl=git branch -r & git branch -a
 gr=git config --get remote.origin.url & git remote show origin
-gm=git commit $*
-gkr=git checkout -b $1 origin/$1
-gac=git add * & git commit -m "Auto commit" & git pull --rebase &  git push
-gas=git commit -m "Auto commit" & git pull --rebase & git push
-gst=git reset --hard
 
-ns=ng serve
-ni=npm install $*
-nv=node --version & npm --version
-nsetup=npm install -g @angular/cli
+
 
 dm=doskey /MACROS:ALL
 
+;=Terraform
 tf=terraform $*
 tfaa=terraform apply -auto-approve
 tfda=terraform destroy -auto-approve
@@ -43,6 +41,6 @@ d=docker $*
 dc=docker-compose $*
 
 
-:: Start Keycloak on a different server port:
-docker run --name keycloak_dev -p 8180:8180 -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:latest start-dev --http-port=8180
+;=Start Keycloak on a different server port:
+kc_d=docker run --name keycloak_dev -p 8180:8180 -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:latest start-dev --http-port=8180
 
